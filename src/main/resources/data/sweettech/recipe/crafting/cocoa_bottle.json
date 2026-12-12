@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "sweettech:milk_bottle"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "sweettech:cocoa_powder"
+    }
+  ],
+  "result": {
+    "id": "sweettech:cocoa_bottle",
+    "count": 1
+  }
+}

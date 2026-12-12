@@ -1,0 +1,73 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:stick"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 100.0,
+      "item": {
+        "id": "sweettech:candy"
+      }
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_candy"
+        },
+        {
+          "type": "fluid_stack",
+          "amount": 250,
+          "fluid": "sweettech:liquid_caramel"
+        }
+      ],
+      "results": [
+        {
+          "item": {
+            "id": "sweettech:incomplete_candy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_candy"
+        },
+        {
+          "item": "minecraft:red_dye"
+        }
+      ],
+      "results": [
+        {
+          "item": {
+            "id": "sweettech:incomplete_candy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_candy"
+        }
+      ],
+      "results": [
+        {
+          "item": {
+            "id": "sweettech:incomplete_candy"
+          }
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "sweettech:incomplete_candy"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "sweettech:candy_cane_mold"
+  },
+  "loops": 5,
+  "results": [
+    {
+      "chance": 1.0,
+      "id": "sweettech:filled_candy_cane_mold",
+      "count": 1
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_candy_cane"
+        },
+        {
+          "type": "neoforge:single",
+          "fluid": "sweettech:liquid_caramel",
+          "amount": 50
+        }
+      ],
+      "results": [
+        {
+          "id": "sweettech:incomplete_candy_cane"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_candy_cane"
+        },
+        {
+          "item": "minecraft:white_dye"
+        }
+      ],
+      "results": [
+        {
+          "id": "sweettech:incomplete_candy_cane"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_candy_cane"
+        },
+        {
+          "item": "minecraft:red_dye"
+        }
+      ],
+      "results": [
+        {
+          "id": "sweettech:incomplete_candy_cane"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_candy_cane"
+        }
+      ],
+      "results": [
+        {
+          "id": "sweettech:incomplete_candy_cane"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "sweettech:incomplete_candy_cane"
+  }
+}

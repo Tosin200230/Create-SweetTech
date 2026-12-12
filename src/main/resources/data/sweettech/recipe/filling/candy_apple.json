@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "sweettech:apple_on_stick"
+    },
+    {
+      "type": "neoforge:single",
+      "fluid": "sweettech:liquid_caramel",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "sweettech:candy_apple"
+    }
+  ]
+}

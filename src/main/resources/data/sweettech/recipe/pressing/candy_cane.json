@@ -1,0 +1,18 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "sweettech:filled_candy_cane_mold"
+    }
+  ],
+  "results": [
+    {
+      "id": "sweettech:candy_cane",
+      "count": 1
+    },
+    {
+      "id": "sweettech:candy_cane_mold",
+      "count": 1
+    }
+  ]
+}

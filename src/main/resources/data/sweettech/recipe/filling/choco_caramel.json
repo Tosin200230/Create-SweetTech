@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "sweettech:caramel"
+    },
+    {
+      "type": "neoforge:single",
+      "fluid": "create:chocolate",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "sweettech:choco_caramel"
+    }
+  ]
+}

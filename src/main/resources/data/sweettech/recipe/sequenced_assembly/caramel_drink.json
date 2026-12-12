@@ -1,0 +1,81 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "sweettech:caramel_drink_can"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "sweettech:caramel_drink",
+      "count": 1
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_caramel_drink"
+        },
+        {
+          "type": "neoforge:single",
+          "fluid": "sweettech:drinkable_caramel",
+          "amount": 250
+        }
+      ],
+      "results": [
+        {
+          "id": "sweettech:incomplete_caramel_drink"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_caramel_drink"
+        },
+        {
+          "item": "minecraft:golden_apple"
+        }
+      ],
+      "results": [
+        {
+          "id": "sweettech:incomplete_caramel_drink"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_caramel_drink"
+        },
+        {
+          "item": "minecraft:iron_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "sweettech:incomplete_caramel_drink"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_caramel_drink"
+        }
+      ],
+      "results": [
+        {
+          "id": "sweettech:incomplete_caramel_drink"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "sweettech:incomplete_caramel_drink"
+  }
+}

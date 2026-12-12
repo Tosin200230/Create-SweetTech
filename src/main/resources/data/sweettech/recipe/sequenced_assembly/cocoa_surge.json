@@ -1,0 +1,113 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "sweettech:cocoa_surge_can"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "sweettech:cocoa_surge",
+      "count": 1
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_cocoa_surge"
+        },
+        {
+          "type": "neoforge:single",
+          "fluid": "sweettech:cocoa",
+          "amount": 250
+        }
+      ],
+      "results": [
+        {
+          "id": "sweettech:incomplete_cocoa_surge"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_cocoa_surge"
+        },
+        {
+          "item": "minecraft:sweet_berries"
+        }
+      ],
+      "results": [
+        {
+          "id": "sweettech:incomplete_cocoa_surge"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_cocoa_surge"
+        },
+        {
+          "item": "minecraft:sweet_berries"
+        }
+      ],
+      "results": [
+        {
+          "id": "sweettech:incomplete_cocoa_surge"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_cocoa_surge"
+        },
+        {
+          "item": "minecraft:glowstone_dust"
+        }
+      ],
+      "results": [
+        {
+          "id": "sweettech:incomplete_cocoa_surge"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_cocoa_surge"
+        },
+        {
+          "item": "minecraft:iron_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "sweettech:incomplete_cocoa_surge"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "sweettech:incomplete_cocoa_surge"
+        }
+      ],
+      "results": [
+        {
+          "id": "sweettech:incomplete_cocoa_surge"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "sweettech:incomplete_cocoa_surge"
+  }
+}
