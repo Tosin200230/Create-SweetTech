@@ -84,6 +84,56 @@ public class Fluids {
                             .build()
                             .register();
 
+            public static final FluidEntry<BaseFlowingFluid.Flowing> Berry_jam =
+                        REGISTRATE.fluid("berry_jam",
+                                        ResourceLocation.fromNamespaceAndPath("sweettech",
+                                                "block/berry_jam_still"),
+                                        ResourceLocation.fromNamespaceAndPath("sweettech",
+                                                "block/berry_jam_flow")
+                                )
+                                .properties(p -> p
+                                        .density(2000)
+                                        .motionScale(0.001)
+                                        .canSwim(false)
+                                        .canDrown(true)
+                                )
+                                .fluidProperties(p -> p
+                                        .levelDecreasePerBlock(1)
+                                        .tickRate(40)
+                                        .slopeFindDistance(2)
+                                        .explosionResistance(100F)
+                                )
+                                .source(BaseFlowingFluid.Source::new)
+                                .bucket()
+                                .removeTab(CreativeModeTabs.SEARCH)
+                                .build()
+                                .register();
+
+                public static final FluidEntry<BaseFlowingFluid.Flowing> Berry_milkshake =
+                            REGISTRATE.fluid("berry_milkshake",
+                                            ResourceLocation.fromNamespaceAndPath("sweettech",
+                                                    "block/berry_milkshake_still"),
+                                            ResourceLocation.fromNamespaceAndPath("sweettech",
+                                                    "block/berry_milkshake_flow")
+                                    )
+                                    .properties(p -> p
+                                            .density(2000)
+                                            .motionScale(0.003)
+                                            .canSwim(false)
+                                            .canDrown(true)
+                                    )
+                                    .fluidProperties(p -> p
+                                            .levelDecreasePerBlock(1)
+                                            .tickRate(16)
+                                            .slopeFindDistance(4)
+                                            .explosionResistance(100F)
+                                    )
+                                    .source(BaseFlowingFluid.Source::new)
+                                    .bucket()
+                                    .removeTab(CreativeModeTabs.SEARCH)
+                                    .build()
+                                    .register();
+
     public static void register() {
 
     }

@@ -18,7 +18,7 @@ public class Create_SweetTech {
                     .icon(() -> new ItemStack(Items.Caramel_drink.get()))
                     .displayItems((parameters, output) -> {
                         Items.Items.getEntries().forEach(item -> {
-                            if (!item.getId().getPath().startsWith("incomplete_")) {
+                            if (DEBUG.DebugMode || !item.getId().getPath().startsWith("incomplete_")) {
                                 output.accept(item.get().getDefaultInstance());
                             }
                         });

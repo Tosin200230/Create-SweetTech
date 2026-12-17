@@ -24,7 +24,7 @@ public class Items {
             () -> new Item(new Item.Properties()
                     .food(new FoodProperties(
                             2,
-                            0.3F,
+                            0.9F,
                             false,
                             3,
                             Optional.empty(),
@@ -39,7 +39,7 @@ public class Items {
             .stacksTo(64)
             .food(new FoodProperties(
                     1,
-                    1F,
+                    2F,
                     false,
                     1,
                     Optional.empty(),
@@ -47,23 +47,23 @@ public class Items {
             ))
     ));
 
-    public static final DeferredHolder<Item, Item> AplleStick = Items.register("apple_on_stick", () -> new Item(new Item.Properties()
+    public static final DeferredHolder<Item, Item> AppleStick = Items.register("apple_on_stick", () -> new Item(new Item.Properties()
             .stacksTo(64)
             .food(new FoodProperties(
-                    2,
-                    0.3F,
+                    4,
+                    0.6F,
                     false,
-                    2,
+                    1.6F,
                     Optional.of(new ItemStack(net.minecraft.world.item.Items.STICK)),
                     Collections.emptyList()
             ))
     ));
 
-    public static final DeferredHolder<Item, Item> CandyAplle = Items.register("candy_apple", () -> new Item(new Item.Properties()
+    public static final DeferredHolder<Item, Item> CandyApple = Items.register("candy_apple", () -> new Item(new Item.Properties()
             .stacksTo(64)
             .food(new FoodProperties(
-                    4,
-                    0.6F,
+                    7,
+                    1.5F,
                     false,
                     3,
                     Optional.of(new ItemStack(net.minecraft.world.item.Items.STICK)),
@@ -76,7 +76,7 @@ public class Items {
             () -> new Item(new Item.Properties()
                     .food(new FoodProperties(
                             5,
-                            1F,
+                            3F,
                             false,
                             2,
                             Optional.empty(),
@@ -88,8 +88,8 @@ public static final DeferredHolder<Item, Item> Candy = Items.register(
         "candy",
         () -> new Item(new Item.Properties()
                 .food(new FoodProperties(
-                        2,
-                        0.5F,
+                        4,
+                        1.3F,
                         false,
                         3,
                         Optional.of(new ItemStack(net.minecraft.world.item.Items.STICK)),
@@ -98,7 +98,7 @@ public static final DeferredHolder<Item, Item> Candy = Items.register(
         )
 );
 
-public static final DeferredHolder<Item, Item> Incopmlete_candy = Items.register(
+public static final DeferredHolder<Item, Item> Incomplete_candy = Items.register(
         "incomplete_candy",
         () -> new Item(new Item.Properties()
         )
@@ -108,8 +108,8 @@ public static final DeferredHolder<Item, Item> Candy_cane = Items.register(
         "candy_cane",
         () -> new Item(new Item.Properties()
                 .food(new FoodProperties(
-                        4,
-                        2F,
+                        6,
+                        2.1F,
                         false,
                         2,
                         Optional.empty(),
@@ -142,8 +142,8 @@ public static final DeferredHolder<Item, Item> Caramel_drink = Items.register(
         "caramel_drink",
         () -> new Item(new Item.Properties()
                 .food(new FoodProperties(
-                        3,
-                        4F,
+                        5,
+                        3F,
                         true,
                         1,
                         Optional.of(new ItemStack(Caramel_drink_can.get())),
@@ -189,7 +189,7 @@ public static final DeferredHolder<Item, Item> Milk_bottle = Items.register(
         () -> new Item(new Item.Properties()
                 .food(new FoodProperties(
                         3,
-                        0.5F,
+                        1F,
                         true,
                         1,
                         Optional.of(new ItemStack(net.minecraft.world.item.Items.GLASS_BOTTLE)),
@@ -233,8 +233,8 @@ public static final DeferredHolder<Item, Item> Cocoa_surge = Items.register(
         "cocoa_surge",
         () -> new Item(new Item.Properties()
                 .food(new FoodProperties(
-                        3,
-                        1F,
+                        6,
+                        2.5F,
                         true,
                         1,
                         Optional.of(new ItemStack(Cocoa_surge_can.get())),
@@ -268,6 +268,111 @@ public static final DeferredHolder<Item, Item> Cocoa_surge = Items.register(
 public static final DeferredHolder<Item, Item> Incomplete_cocoa_surge = Items.register(
         "incomplete_cocoa_surge",
         () -> new Item(new Item.Properties())
+);
+
+public static final DeferredHolder<Item, Item> Slice_of_bread = Items.register(
+        "slice_of_bread",
+        () -> new Item(new Item.Properties()
+                .food(new FoodProperties(
+                        1,
+                        1.2F,
+                        false,
+                        1,
+                        Optional.empty(),
+                        Collections.emptyList()
+                ))
+        )
+);
+
+public static final DeferredHolder<Item, Item> Buttered_bread = Items.register(
+        "buttered_bread",
+        () -> new Item(new Item.Properties()
+                .food(new FoodProperties(
+                        3,
+                        2F,
+                        false,
+                        1,
+                        Optional.empty(),
+                        Collections.emptyList()
+                ))
+        )
+);
+
+public static final DeferredHolder<Item, Item> Bread_with_berry_jam = Items.register(
+        "bread_with_berry_jam",
+        () -> new Item(new Item.Properties()
+                .food(new FoodProperties(
+                        4,
+                        2,
+                        false,
+                        1,
+                        Optional.empty(),
+                        List.of(
+                                new FoodProperties.PossibleEffect(
+                                        () -> new MobEffectInstance(MobEffects.REGENERATION, 120),
+                                        0.8F
+                                ),
+                                new FoodProperties.PossibleEffect(
+                                        () -> new MobEffectInstance(MobEffects.SATURATION, 2),
+                                        0.3F
+                                )
+                        )
+                ))
+        )
+);
+
+public static final DeferredHolder<Item, Item> Berry_jam_bottle = Items.register(
+        "berry_jam_bottle",
+        () -> new Item(new Item.Properties()
+                .craftRemainder(net.minecraft.world.item.Items.GLASS_BOTTLE)
+                .food(new FoodProperties(
+                        3,
+                        1,
+                        true,
+                        1,
+                        Optional.of(new ItemStack(net.minecraft.world.item.Items.GLASS_BOTTLE)),
+                         List.of(
+                                                         new FoodProperties.PossibleEffect(
+                                                                 () -> new MobEffectInstance(MobEffects.REGENERATION, 120),
+                                                                 0.8F
+                                                         ),
+                                 new FoodProperties.PossibleEffect(
+                                         () -> new MobEffectInstance(MobEffects.SATURATION, 2),
+                                         0.3F
+                                 )
+                         )
+                ))
+        )
+        { @Override public UseAnim getUseAnimation(ItemStack stack) { return UseAnim.DRINK; } }
+);
+
+public static final DeferredHolder<Item, Item> Berry_milkshake_bottle = Items.register(
+        "berry_milkshake_bottle",
+        () -> new Item(new Item.Properties()
+                .food(new FoodProperties(
+                        4,
+                        2.2F,
+                        true,
+                        1,
+                        Optional.of(new ItemStack(net.minecraft.world.item.Items.GLASS_BOTTLE)),
+                         List.of(
+                                                         new FoodProperties.PossibleEffect(
+                                                                 () -> new MobEffectInstance(MobEffects.REGENERATION, 300),
+                                                                 1.0F
+                                                         ),
+                                 new FoodProperties.PossibleEffect(
+                                         () -> new MobEffectInstance(MobEffects.SATURATION, 4),
+                                         0.6F
+                                 ),
+                                 new FoodProperties.PossibleEffect(
+                                         () -> new MobEffectInstance(MobEffects.HEALTH_BOOST, 1200, 2),
+                                         3.0F
+                                 )
+
+                                                         )
+                ))
+        )
+        { @Override public UseAnim getUseAnimation(ItemStack stack) { return UseAnim.DRINK; } }
 );
 
     public static void register(IEventBus EventBus) {
