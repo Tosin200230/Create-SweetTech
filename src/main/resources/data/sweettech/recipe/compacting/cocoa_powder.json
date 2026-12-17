@@ -1,0 +1,18 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "minecraft:cocoa_beans"
+    }
+  ],
+  "results": [
+    {
+      "id": "sweettech:cocoa_powder",
+      "count": 1
+    },
+    {
+      "chance": 0.2,
+      "id": "sweettech:cocoa_powder"
+    }
+  ]
+}

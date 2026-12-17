@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "sweettech:slice_of_bread"
+    },
+    {
+      "item": "sweettech:slice_of_bread"
+    },
+    {
+      "item": "sweettech:slice_of_bread"
+    },
+    {
+      "item": "sweettech:butter"
+    },
+    {
+      "item": "sweettech:slice_of_bread"
+    },
+    {
+      "item": "sweettech:slice_of_bread"
+    },
+    {
+      "item": "sweettech:slice_of_bread"
+    }
+  ],
+  "result": {
+    "id": "sweettech:buttered_bread",
+    "count": 6
+  }
+}

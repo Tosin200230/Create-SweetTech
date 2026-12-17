@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "sweettech:slice_of_bread"
+    },
+    {
+      "type": "neoforge:single",
+      "fluid": "sweettech:berry_jam",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "sweettech:bread_with_berry_jam"
+    }
+  ]
+}

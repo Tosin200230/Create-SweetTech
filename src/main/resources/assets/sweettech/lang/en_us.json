@@ -30,5 +30,16 @@
   "item.sweettech.cocoa_bottle": "Cocoa Bottle",
   "item.sweettech.cocoa_surge": "Cocoa Surge",
   "item.sweettech.cocoa_surge_can": "Cocoa Surge Can",
-  "item.sweettech.incomplete_cocoa_surge": "Incomplete Cocoa Surge"
+  "item.sweettech.incomplete_cocoa_surge": "Incomplete Cocoa Surge",
+  "item.sweettech.slice_of_bread": "Slice of bread",
+  "item.sweettech.buttered_bread": "Buttered bread",
+  "item.sweettech.berry_jam_bucket": "Berry jam bucket",
+  "fluid.sweettech.berry_jam": "Berry jam",
+  "block.sweettech.berry_jam": "Berry jam",
+  "item.sweettech.bread_with_berry_jam": "Bread with berry jem",
+  "item.sweettech.berry_jam_bottle": "Berry jam bottle",
+  "item.sweettech.berry_milkshake_bottle": "Berry milkshake bottle",
+  "item.sweettech.berry_milkshake_bucket": "Berry milkshake bucket",
+  "fluid.sweettech.berry_milkshake": "Berry milkshake",
+  "block.sweettech.berry_milkshake": "Berry milkshake"
 }

@@ -30,5 +30,16 @@
   "item.sweettech.cocoa_bottle": "Бутылка какао",
   "item.sweettech.cocoa_surge": "Какао-Всплеск",
   "item.sweettech.cocoa_surge_can": "Банка Какао-Всплеск",
-  "item.sweettech.incomplete_cocoa_surge": "Незаконченный Какао-Всплеск"
+  "item.sweettech.incomplete_cocoa_surge": "Незаконченный Какао-Всплеск",
+  "item.sweettech.slice_of_bread": "Кусочек хлеба",
+  "item.sweettech.buttered_bread": "Хлеб с маслом",
+  "item.sweettech.berry_jam_bucket": "Ведро ягодного джема",
+  "fluid.sweettech.berry_jam": "Ягодный джем",
+  "block.sweettech.berry_jam": "Ягодный джем",
+  "item.sweettech.bread_with_berry_jam": "Хлеб с ягодным джемом",
+  "item.sweettech.berry_jam_bottle": "Бутылочка с ягодным джемом",
+  "item.sweettech.berry_milkshake_bottle": "Бутылочка с ягодным молочным коктелем",
+  "item.sweettech.berry_milkshake_bucket": "Ведро ягодного молочного коктеля",
+  "fluid.sweettech.berry_milkshake": "Ягодный молочный коктель",
+  "block.sweettech.berry_milkshake": "Ягодный молочный коктель"
 }

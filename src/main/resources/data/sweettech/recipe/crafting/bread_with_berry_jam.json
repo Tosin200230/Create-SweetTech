@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "sweettech:slice_of_bread"
+    },
+    {
+      "item": "sweettech:berry_jam_bottle"
+    }
+  ],
+  "result": {
+    "id": "sweettech:bread_with_berry_jam",
+    "count": 1
+  }
+}

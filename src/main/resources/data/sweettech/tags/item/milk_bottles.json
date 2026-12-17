@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "sweettech:milk_bottle",
+    {
+      "id": "farmersdelight:milk_bottle",
+      "required": false
+    }
+  ]
+}

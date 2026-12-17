@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "type": "neoforge:single",
+      "fluid": "sweettech:berry_jam",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "sweettech:berry_jam_bottle"
+    }
+  ]
+}
